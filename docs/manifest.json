@@ -1,0 +1,780 @@
+{
+  "generator_version": "1.0.0",
+  "repo_source": "http://local_proxy@127.0.0.1:55870/git/rbarfinezhadfeli0/pyrithmic",
+  "repo_fingerprint": "3d7fcd7d6bf3836e95f1ddd0294e93fb1946608b06fe03c9af7c3f7d613b4e72",
+  "commit_sha": "36c0cd8ff6edb795c539b0fda1524ef0791590bd",
+  "files_scanned": 100,
+  "docs_created": 263,
+  "bytes_written": 2114101,
+  "total_words_estimated": 59411,
+  "start_time": "2025-11-15T11:02:23.299763",
+  "file_map": {
+    ".editorconfig": {
+      "size": 332,
+      "type": "text",
+      "modified": 1763204315.2126875
+    },
+    ".github/workflows/release.yml": {
+      "size": 637,
+      "type": "text",
+      "modified": 1763204315.2136874
+    },
+    ".github/workflows/test.yml": {
+      "size": 583,
+      "type": "text",
+      "modified": 1763204315.2136874
+    },
+    ".gitignore": {
+      "size": 2155,
+      "type": "text",
+      "modified": 1763204315.2136874
+    },
+    ".vscode/settings.json": {
+      "size": 181,
+      "type": "text",
+      "modified": 1763204315.2146873
+    },
+    "LICENSE": {
+      "size": 1070,
+      "type": "text",
+      "modified": 1763204315.2146873
+    },
+    "MANIFEST.in": {
+      "size": 147,
+      "type": "text",
+      "modified": 1763204315.2146873
+    },
+    "README.md": {
+      "size": 14302,
+      "type": "text",
+      "modified": 1763204315.2146873
+    },
+    "generate_docs.py": {
+      "size": 38086,
+      "type": "text",
+      "modified": 1763204534.5828698
+    },
+    "pyproject.toml": {
+      "size": 98,
+      "type": "text",
+      "modified": 1763204315.2156875
+    },
+    "setup.cfg": {
+      "size": 71,
+      "type": "text",
+      "modified": 1763204315.2156875
+    },
+    "setup.py": {
+      "size": 1744,
+      "type": "text",
+      "modified": 1763204315.2156875
+    },
+    "src/rithmic/__init__.py": {
+      "size": 345,
+      "type": "text",
+      "modified": 1763204315.2156875
+    },
+    "src/rithmic/callbacks/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2166874
+    },
+    "src/rithmic/callbacks/callbacks.py": {
+      "size": 3725,
+      "type": "text",
+      "modified": 1763204315.2166874
+    },
+    "src/rithmic/certificates/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2176874
+    },
+    "src/rithmic/certificates/rithmic_ssl_cert_auth_params": {
+      "size": 2094,
+      "type": "text",
+      "modified": 1763204315.2176874
+    },
+    "src/rithmic/config/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2176874
+    },
+    "src/rithmic/config/credentials.py": {
+      "size": 1664,
+      "type": "text",
+      "modified": 1763204315.2186875
+    },
+    "src/rithmic/config/envs/RITHMIC_CREDENTIALS_SKELETON.ini": {
+      "size": 153,
+      "type": "text",
+      "modified": 1763204315.2186875
+    },
+    "src/rithmic/config/envs/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2186875
+    },
+    "src/rithmic/interfaces/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2196875
+    },
+    "src/rithmic/interfaces/base.py": {
+      "size": 9788,
+      "type": "text",
+      "modified": 1763204315.2196875
+    },
+    "src/rithmic/interfaces/history/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2206874
+    },
+    "src/rithmic/interfaces/history/history_api.py": {
+      "size": 16226,
+      "type": "text",
+      "modified": 1763204315.2206874
+    },
+    "src/rithmic/interfaces/order/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2216876
+    },
+    "src/rithmic/interfaces/order/order_api.py": {
+      "size": 37235,
+      "type": "text",
+      "modified": 1763204315.2226875
+    },
+    "src/rithmic/interfaces/order/order_types.py": {
+      "size": 24304,
+      "type": "text",
+      "modified": 1763204315.2226875
+    },
+    "src/rithmic/interfaces/order/status_manager.py": {
+      "size": 14035,
+      "type": "text",
+      "modified": 1763204315.2236874
+    },
+    "src/rithmic/interfaces/ticker/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2236874
+    },
+    "src/rithmic/interfaces/ticker/ticker_api.py": {
+      "size": 18423,
+      "type": "text",
+      "modified": 1763204315.2246876
+    },
+    "src/rithmic/protocol_buffers/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2256875
+    },
+    "src/rithmic/protocol_buffers/base.proto": {
+      "size": 117,
+      "type": "text",
+      "modified": 1763204315.2256875
+    },
+    "src/rithmic/protocol_buffers/base_pb2.py": {
+      "size": 1728,
+      "type": "text",
+      "modified": 1763204315.2256875
+    },
+    "src/rithmic/protocol_buffers/best_bid_offer_pb2.py": {
+      "size": 9779,
+      "type": "text",
+      "modified": 1763204315.2266874
+    },
+    "src/rithmic/protocol_buffers/exchange_order_notification_pb2.py": {
+      "size": 36707,
+      "type": "text",
+      "modified": 1763204315.2266874
+    },
+    "src/rithmic/protocol_buffers/last_trade_pb2.py": {
+      "size": 12382,
+      "type": "text",
+      "modified": 1763204315.2276876
+    },
+    "src/rithmic/protocol_buffers/request_account_list_pb2.py": {
+      "size": 4581,
+      "type": "text",
+      "modified": 1763204315.2276876
+    },
+    "src/rithmic/protocol_buffers/request_bracket_order_pb2.py": {
+      "size": 30317,
+      "type": "text",
+      "modified": 1763204315.2286875
+    },
+    "src/rithmic/protocol_buffers/request_cancel_order_pb2.py": {
+      "size": 5543,
+      "type": "text",
+      "modified": 1763204315.2286875
+    },
+    "src/rithmic/protocol_buffers/request_front_month_contract_pb2.py": {
+      "size": 3876,
+      "type": "text",
+      "modified": 1763204315.2286875
+    },
+    "src/rithmic/protocol_buffers/request_heartbeat_pb2.py": {
+      "size": 3053,
+      "type": "text",
+      "modified": 1763204315.2286875
+    },
+    "src/rithmic/protocol_buffers/request_login_info_pb2.py": {
+      "size": 2306,
+      "type": "text",
+      "modified": 1763204315.2506876
+    },
+    "src/rithmic/protocol_buffers/request_login_pb2.py": {
+      "size": 7591,
+      "type": "text",
+      "modified": 1763204315.2506876
+    },
+    "src/rithmic/protocol_buffers/request_logout_pb2.py": {
+      "size": 2249,
+      "type": "text",
+      "modified": 1763204315.2506876
+    },
+    "src/rithmic/protocol_buffers/request_market_data_update_pb2.py": {
+      "size": 8157,
+      "type": "text",
+      "modified": 1763204315.2516878
+    },
+    "src/rithmic/protocol_buffers/request_modify_order_pb2.py": {
+      "size": 14834,
+      "type": "text",
+      "modified": 1763204315.2516878
+    },
+    "src/rithmic/protocol_buffers/request_new_order_pb2.py": {
+      "size": 18283,
+      "type": "text",
+      "modified": 1763204315.2516878
+    },
+    "src/rithmic/protocol_buffers/request_reference_data_pb2.py": {
+      "size": 3335,
+      "type": "text",
+      "modified": 1763204315.2516878
+    },
+    "src/rithmic/protocol_buffers/request_rithmic_system_info_pb2.py": {
+      "size": 2444,
+      "type": "text",
+      "modified": 1763204315.2526877
+    },
+    "src/rithmic/protocol_buffers/request_show_order_history_detail_pb2.py": {
+      "size": 4844,
+      "type": "text",
+      "modified": 1763204315.2526877
+    },
+    "src/rithmic/protocol_buffers/request_subscribe_for_order_updates_pb2.py": {
+      "size": 3823,
+      "type": "text",
+      "modified": 1763204315.2526877
+    },
+    "src/rithmic/protocol_buffers/request_subscribe_to_bracket_updates_pb2.py": {
+      "size": 4013,
+      "type": "text",
+      "modified": 1763204315.2526877
+    },
+    "src/rithmic/protocol_buffers/request_tick_bar_replay_pb2.py": {
+      "size": 11408,
+      "type": "text",
+      "modified": 1763204315.2526877
+    },
+    "src/rithmic/protocol_buffers/request_time_bar_replay_pb2.py": {
+      "size": 9843,
+      "type": "text",
+      "modified": 1763204315.2536876
+    },
+    "src/rithmic/protocol_buffers/request_trade_routes_pb2.py": {
+      "size": 2770,
+      "type": "text",
+      "modified": 1763204315.2536876
+    },
+    "src/rithmic/protocol_buffers/request_update_stop_bracket_level_pb2.py": {
+      "size": 5249,
+      "type": "text",
+      "modified": 1763204315.2536876
+    },
+    "src/rithmic/protocol_buffers/request_update_target_bracket_level_pb2.py": {
+      "size": 5302,
+      "type": "text",
+      "modified": 1763204315.2546878
+    },
+    "src/rithmic/protocol_buffers/response_account_list_pb2.py": {
+      "size": 5721,
+      "type": "text",
+      "modified": 1763204315.2546878
+    },
+    "src/rithmic/protocol_buffers/response_bracket_order_pb2.py": {
+      "size": 5019,
+      "type": "text",
+      "modified": 1763204315.2546878
+    },
+    "src/rithmic/protocol_buffers/response_cancel_order_pb2.py": {
+      "size": 4562,
+      "type": "text",
+      "modified": 1763204315.2546878
+    },
+    "src/rithmic/protocol_buffers/response_front_month_contract_pb2.py": {
+      "size": 5718,
+      "type": "text",
+      "modified": 1763204315.2556877
+    },
+    "src/rithmic/protocol_buffers/response_heartbeat_pb2.py": {
+      "size": 3455,
+      "type": "text",
+      "modified": 1763204315.2556877
+    },
+    "src/rithmic/protocol_buffers/response_login_info_pb2.py": {
+      "size": 5912,
+      "type": "text",
+      "modified": 1763204315.2556877
+    },
+    "src/rithmic/protocol_buffers/response_login_pb2.py": {
+      "size": 5499,
+      "type": "text",
+      "modified": 1763204315.2556877
+    },
+    "src/rithmic/protocol_buffers/response_logout_pb2.py": {
+      "size": 2649,
+      "type": "text",
+      "modified": 1763204315.2566876
+    },
+    "src/rithmic/protocol_buffers/response_market_data_update_pb2.py": {
+      "size": 2834,
+      "type": "text",
+      "modified": 1763204315.2566876
+    },
+    "src/rithmic/protocol_buffers/response_new_order_pb2.py": {
+      "size": 4670,
+      "type": "text",
+      "modified": 1763204315.2566876
+    },
+    "src/rithmic/protocol_buffers/response_reference_data_pb2.py": {
+      "size": 17849,
+      "type": "text",
+      "modified": 1763204315.2566876
+    },
+    "src/rithmic/protocol_buffers/response_rithmic_system_info_pb2.py": {
+      "size": 3254,
+      "type": "text",
+      "modified": 1763204315.2576878
+    },
+    "src/rithmic/protocol_buffers/response_show_order_history_detail_pb2.py": {
+      "size": 3063,
+      "type": "text",
+      "modified": 1763204315.2576878
+    },
+    "src/rithmic/protocol_buffers/response_subscribe_for_order_updates_pb2.py": {
+      "size": 2979,
+      "type": "text",
+      "modified": 1763204315.2576878
+    },
+    "src/rithmic/protocol_buffers/response_tick_bar_replay_pb2.py": {
+      "size": 12012,
+      "type": "text",
+      "modified": 1763204315.2576878
+    },
+    "src/rithmic/protocol_buffers/response_time_bar_replay_pb2.py": {
+      "size": 11966,
+      "type": "text",
+      "modified": 1763204315.2586877
+    },
+    "src/rithmic/protocol_buffers/response_trade_routes_pb2.py": {
+      "size": 5596,
+      "type": "text",
+      "modified": 1763204315.2586877
+    },
+    "src/rithmic/protocol_buffers/response_update_stop_bracket_level_pb2.py": {
+      "size": 3063,
+      "type": "text",
+      "modified": 1763204315.2586877
+    },
+    "src/rithmic/protocol_buffers/response_update_target_bracket_level_pb2.py": {
+      "size": 3096,
+      "type": "text",
+      "modified": 1763204315.2586877
+    },
+    "src/rithmic/protocol_buffers/rithmic_order_notification_pb2.py": {
+      "size": 30185,
+      "type": "text",
+      "modified": 1763204315.2596877
+    },
+    "src/rithmic/tools/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2596877
+    },
+    "src/rithmic/tools/general.py": {
+      "size": 1688,
+      "type": "text",
+      "modified": 1763204315.2606876
+    },
+    "src/rithmic/tools/meta.py": {
+      "size": 157,
+      "type": "text",
+      "modified": 1763204315.2606876
+    },
+    "src/rithmic/tools/pyrithmic_exceptions.py": {
+      "size": 1082,
+      "type": "text",
+      "modified": 1763204315.2606876
+    },
+    "src/rithmic/tools/pyrithmic_logger.py": {
+      "size": 405,
+      "type": "text",
+      "modified": 1763204315.2606876
+    },
+    "tests/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2616878
+    },
+    "tests/integration/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2616878
+    },
+    "tests/integration/conftest.py": {
+      "size": 2121,
+      "type": "text",
+      "modified": 1763204315.2616878
+    },
+    "tests/integration/test_rithmic_history_api_int.py": {
+      "size": 6400,
+      "type": "text",
+      "modified": 1763204315.2626877
+    },
+    "tests/integration/test_rithmic_order_api_int.py": {
+      "size": 19344,
+      "type": "text",
+      "modified": 1763204315.2626877
+    },
+    "tests/integration/test_rithmic_ticker_api_int.py": {
+      "size": 5345,
+      "type": "text",
+      "modified": 1763204315.2626877
+    },
+    "tests/unit/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2636876
+    },
+    "tests/unit/fixtures/__init__.py": {
+      "size": 0,
+      "type": "text",
+      "modified": 1763204315.2636876
+    },
+    "tests/unit/fixtures/api_fixtures.py": {
+      "size": 1075,
+      "type": "text",
+      "modified": 1763204315.2636876
+    },
+    "tests/unit/fixtures/mocked_messages.py": {
+      "size": 7874,
+      "type": "text",
+      "modified": 1763204315.2646878
+    },
+    "tests/unit/test_rithmic_base_api.py": {
+      "size": 2139,
+      "type": "text",
+      "modified": 1763204315.2646878
+    },
+    "tests/unit/test_rithmic_order_api.py": {
+      "size": 1881,
+      "type": "text",
+      "modified": 1763204315.2646878
+    },
+    "tests/unit/test_rithmic_order_order_types.py": {
+      "size": 7294,
+      "type": "text",
+      "modified": 1763204315.2646878
+    },
+    "tests/unit/test_rithmic_order_status_manager.py": {
+      "size": 7478,
+      "type": "text",
+      "modified": 1763204315.2646878
+    },
+    "tests/unit/test_rithmic_ticker_api.py": {
+      "size": 552,
+      "type": "text",
+      "modified": 1763204315.2656877
+    },
+    "tox.ini": {
+      "size": 282,
+      "type": "text",
+      "modified": 1763204315.2656877
+    },
+    "vscode.env": {
+      "size": 32,
+      "type": "text",
+      "modified": 1763204315.2656877
+    }
+  },
+  "checksums": {
+    "vscode.env_kw.md": "c71be6400fe31a05505be730502c3b1e5cb1e3f0d7bcabc7ea767e2fa2dc0882",
+    "generate_docs.py_docs.md": "706ea04a52147b41cb63f37dee0cd79af22cac4729b07fe77dcc87aae98a0de2",
+    "tox.ini_kw.md": "e990181ef228a721ea9d8cb2777f7273fb0f1730ba5eda5e5806a884b4e261b8",
+    ".editorconfig_docs.md": "2fc7d7b882fd244d46c2413a72a9f70d17f491ec231d394e54a9497cfe9690db",
+    "LICENSE_kw.md": "76a8e045bd67cce40a85fe973aaf7e2c042a1893b7c47007fdd467c215445862",
+    "MANIFEST.in_docs.md": "38b8699a3942c167e2965dadd6cebb049797c6df1404ac2b6d1f6a13826e5b00",
+    ".editorconfig_kw.md": "0b6aac3f089f3bc743f7a19b24506191dc2dcc2020a5fa80d7df11a942a7fb98",
+    "vscode.env_docs.md": "06782a5a8d9e37b5b645da7929dad828f7d38ebbf75b1cef8bfdc38c2968044f",
+    "tox.ini_docs.md": "2b8363fc87eebc80fbf1c079735f4ca16f0034d9e5ea1c80b6e9ed3e62d230d4",
+    "index.md": "fda53d4745ef4a51d61f2ce7bbea727b654796d9987fb48abadf1a0a32fb88b7",
+    ".gitignore_kw.md": "66761d7a0ddf7082d93696e2e9d713ccfbabfd6e69b109ab8e96a35e49de5119",
+    "setup.cfg_kw.md": "f5e3f2b9d325bf68db12535b85c1c456055abb0ae922b0a7b111c7214ccc4754",
+    "generate_docs.py_kw.md": "b91ecfae98bb9ed8a868603e570436ae3833002bdbda42c8461c695c8d692483",
+    "README.md_kw.md": "37e73f8e7f1f90af2cf434291f36d1b38f3754ac45b602c802f193f89827d0ae",
+    "sub.md": "36352112ff2a84a9bf9d3b1a42ef9dae3cc491bf06e82200cbca23b4ed61a2f6",
+    "setup.py_kw.md": "33a9e17882bcfd0a8d56cee79781e8b3dac5a7ca6388664484bbe73ffd3b8594",
+    "pyproject.toml_docs.md": "982290167acc603fa5fd67c50bc597da9ae942a8a8e59b2329761422de436a0a",
+    "README.md_docs.md": "4370f7cff55c99d8db6e0bceb7bb942f68f90307e7f64df268def8fb3f1cb534",
+    "keywords.md": "5afa3f5efe9091a5173f0d1a5c870945969ceecd46b20b3a2bedfb9beb684764",
+    "LICENSE_docs.md": "7ea6028a4f558607617fc411f132ff7df968013fa68a1f46e37193817b9570d4",
+    ".gitignore_docs.md": "3196f2a03a62bc4e769d4d2715ff89841794b85364cc42b0b22aa155fe011313",
+    "doc.md": "b606f99bcdab46273e4ae6a3d4912e4e16ddb596f6b7251b350b9f46912c1964",
+    "setup.py_docs.md": "013764d56c736747a0b5cc557299465c304eda833d07fa387f905f5a50bbf156",
+    "setup.cfg_docs.md": "d488d72bb12c2187501b996e32a7d5db4f1a2c460dfd182fb01b9538dfb1a446",
+    "MANIFEST.in_kw.md": "fbb20309c8e9e466ae47733e5b786e8bf47b895676bb45239907967871b724bb",
+    "comprehensive_book.md": "e2994c48f485ed1a8eff8d04da211860ae7bd3731de265685f4c2ab1959a0922",
+    "pyproject.toml_kw.md": "9dad3d0d200827b01cb5263832112c52db95d1fb81ce9c6aed2c6dec1693b03c",
+    "verification_report.md": "1a0a1ff5602af6d5f4f9b524f80232162589d3ba6cfc2084f4bf109c089e3701",
+    "tests/index.md": "c2697a460409ff1bcad3bfd047729954f17d68729546306916477b3da57f66fc",
+    "tests/sub.md": "25d6aa37649a1dc583537aef9f403850416799d539f352b27f73b08ed1f49d4e",
+    "tests/__init__.py_kw.md": "ec73effbb140864a6e3ebe173fc553b891007d5dbb38afcec36ea42532aa18de",
+    "tests/__init__.py_docs.md": "2009a304ae2e2ccfec30748b0a05d896282c6e1483c641fbfd1f9a809eade1af",
+    "tests/doc.md": "638b4028d23e5286bfe795c903f3ad2ad3ff62298de9da8c82fa64649a8b697e",
+    "tests/unit/test_rithmic_order_status_manager.py_docs.md": "f5f7266aed2b1e92e910525cc4940b44820ef014465b7455dfd69bb3dc68b69a",
+    "tests/unit/test_rithmic_ticker_api.py_kw.md": "2efd097f8ef0bf8da999cb5fa03ea55236efe129751a1da13bd42cce6615070d",
+    "tests/unit/test_rithmic_order_status_manager.py_kw.md": "4b92aee7152ad05415c77e6186e76f9a0be9008cec78dd949c8beb8f45f2e633",
+    "tests/unit/test_rithmic_base_api.py_docs.md": "aaf8878612056b14ddbca603ea974e5c6988b90e0a6ae802a10a257ccf992980",
+    "tests/unit/test_rithmic_order_order_types.py_kw.md": "176e11116e010c707e171410e838f0389af8e1feb2d40ea44001703710475603",
+    "tests/unit/index.md": "e89583d51ea47970675280762ec20099f0039e61a51a86160c3bce7c219407fe",
+    "tests/unit/test_rithmic_ticker_api.py_docs.md": "157d9101cc7eb5ac5b5d3700981f2fbc1242a7de2d409201e20d48212038be55",
+    "tests/unit/sub.md": "2b5e0023b5247750ee7d8eb241fa1bcf06f4229f4fc8d235e4ebfc1e133e3073",
+    "tests/unit/test_rithmic_base_api.py_kw.md": "5aed52ef1340906dbce4b96fc30a345f5f9fe761596261963d8b2c0f608cb47c",
+    "tests/unit/__init__.py_kw.md": "bb8076c283941390f8dce721e8ed596da8fa0a4386356d1824bf1053b98af54d",
+    "tests/unit/__init__.py_docs.md": "5850c9e46ad6e61b278a181d09a9c5f178d556f229028b020fecb9e3bc1d6732",
+    "tests/unit/test_rithmic_order_api.py_docs.md": "548f58658a1fc392e4028150537330a9542d67316bedc3e47b0444b756b108a1",
+    "tests/unit/doc.md": "aad0ce1c0b7d2ca75a716e7940a2748a51feaae73b6180a7f97ff0fdc52c632b",
+    "tests/unit/test_rithmic_order_order_types.py_docs.md": "82f1a69bb4edc35ec3422890a35d89f3667fb98922c397d4212bad977dc19871",
+    "tests/unit/test_rithmic_order_api.py_kw.md": "d9e3e0e61aa0b3bccbfc24d0eff9b0f5509f09a9bc404eb9710ae6347556cce9",
+    "tests/unit/fixtures/index.md": "9ea3db1f8cba1dd6db386c6d2d632eb8c252feaa43e5391206d62d010fa246d5",
+    "tests/unit/fixtures/mocked_messages.py_docs.md": "6eb0eeaa37c8fbaa8fbefe10ff2e69664a6f95de05477e2acad577f8a1455ef7",
+    "tests/unit/fixtures/api_fixtures.py_docs.md": "1b918e2084f0f0423788579e9ad2c438709c9a234e1e506d5876cfe677326841",
+    "tests/unit/fixtures/api_fixtures.py_kw.md": "7af06ed15c1bb97e0526122633b2a9d546ed95f2b3038b3d3fb1793a317a346c",
+    "tests/unit/fixtures/sub.md": "b8c77292faa374c6abb99dd23a288c99b21d2da52b28a283ded849bb2f49b74d",
+    "tests/unit/fixtures/mocked_messages.py_kw.md": "6ef101e50c8a2ea1a355f6546953b061c45afde97719100345949c5df2db1ed7",
+    "tests/unit/fixtures/__init__.py_kw.md": "901aacb83a036ede4d1db395bb47d7846bd818b79fa32cf6152cfefd5ad1e1fc",
+    "tests/unit/fixtures/__init__.py_docs.md": "18e0ec46de3b9b25dd2e55b843c11abfa08dee2e51f26439fc19f8e8a15f763f",
+    "tests/unit/fixtures/doc.md": "316d4b221ad77e96ecb66c329a41c3a826ef3f8c537eec1c2bea8535874b3943",
+    "tests/integration/index.md": "9bf2d8ee3574fe1575d284add66c16af157ed2c3f06fd131f7742244a6f8a92c",
+    "tests/integration/test_rithmic_order_api_int.py_docs.md": "28e56c1264e85cb8016d1de4b1feebdc0f0fb98cd4bfd25985abf87b2969de6b",
+    "tests/integration/sub.md": "ecc5e7cac6656e75406494b5cf48c3695943a628e8511b2a4ebb1b0f47e3eaeb",
+    "tests/integration/__init__.py_kw.md": "f197e22c2815dbb726d984e38a73b97ff0ed86b402f4d10a9a5b15414b80ea51",
+    "tests/integration/conftest.py_kw.md": "ca6b209dfe1976066ff29d010b9c8e964071e03aa870e1be68ad8cc1dc799b7b",
+    "tests/integration/test_rithmic_history_api_int.py_docs.md": "4227661bd629cec1d95a8e6ba1c539d30964574645bc9ac4a6338236c8792237",
+    "tests/integration/__init__.py_docs.md": "91d82c5c015adf6241082521ad3fd111299359ccef54c016fc5a48e15e354df5",
+    "tests/integration/doc.md": "ac116832738a3657598ff99d6a9885fb5ae43da5462293fb33cd387df558285b",
+    "tests/integration/test_rithmic_ticker_api_int.py_docs.md": "12a225877924e6bb10b68968f7d3c3bc77a8c9b8e4eafc18d912103d430c5470",
+    "tests/integration/test_rithmic_ticker_api_int.py_kw.md": "403b0d7c2ec9f2a336d1f88dc93ddef87f0254cd2c64ef8b3f851ee5045ecf0b",
+    "tests/integration/conftest.py_docs.md": "e84e812c14d367ad8e37748a23a6a33b735982f51f774f7370daec5956c02ac1",
+    "tests/integration/test_rithmic_history_api_int.py_kw.md": "d0bc8cf267100787a758f429884bf2483f0c7584478176bd26ab17a37898b6d1",
+    "tests/integration/test_rithmic_order_api_int.py_kw.md": "e190a15c9f814bc2c9a2633a6222dec60530c511ba6f0da9d962beb3dab446d3",
+    "src/index.md": "f4002b7d05b9c21b417f9a20f2ac0247ce4b966ced6c02d9afd31a9ba658137b",
+    "src/sub.md": "e2097e1bbe84bd18ae3d691764f6f5248846de28a0cff3f5e2927b6b8afb6041",
+    "src/doc.md": "7da81de0ba83caad96a6383e676240b7400936e3e23724d6086aecdb281b35c0",
+    "src/rithmic/index.md": "9e5c6996ca2ff6ff636c81d05ae86655c559d2d7bb826befe19f2ad27e8b83b8",
+    "src/rithmic/sub.md": "b29114893f866296ffc7dc64677845af8dbfc1135dcf857d59f5fc1408187f9b",
+    "src/rithmic/__init__.py_kw.md": "a6f6cdebcdb3112e6c7a0867929171e1b9aa824f93d96ced3aeb989c98f7b755",
+    "src/rithmic/__init__.py_docs.md": "7f25bcd2beab14a5ed80e922d63d19c8976c275961aaf3ae6cff39e16d57a728",
+    "src/rithmic/doc.md": "e220567635d3756e83e63ef5c09f621f53d178c9297c2fab6f9c036de253c180",
+    "src/rithmic/tools/pyrithmic_exceptions.py_docs.md": "8497a624cdad70e270b1e92e896637f82e88b915f22f7cadbc11abecff1b148b",
+    "src/rithmic/tools/index.md": "27e7e114770a2d0d566885775e34ed4f7125b799026876089bfc4a028e470870",
+    "src/rithmic/tools/general.py_kw.md": "f908b187c4b10d0fdf1f89470a4f7bf7c639fb199939ad860b21b24dd71add2e",
+    "src/rithmic/tools/pyrithmic_logger.py_kw.md": "46e86ca8ec3e55b37d11662dc103a46276b54fb9c770cb1940af0a450ab1d49d",
+    "src/rithmic/tools/pyrithmic_logger.py_docs.md": "f99db86c2b3b524570bb30e6e0d0d3c243af980bb42058a1021052bf16569d7a",
+    "src/rithmic/tools/sub.md": "72b5414e3e6a1839c84a4a09e7b76321946b5e2a69404d2971f4fdba090191c1",
+    "src/rithmic/tools/__init__.py_kw.md": "ec551ec2c6a618739a8aa8ab6f05977496a99fc44b7a0926a9d34e6944052799",
+    "src/rithmic/tools/__init__.py_docs.md": "e2bf9861b2994185b4e4ae1be4091270c719a2a0f2b4e4960efa1ac1f08e49ef",
+    "src/rithmic/tools/meta.py_docs.md": "293aa27cf7e388100eb2867d5e431c8b371d4136d95fd7febebeaa89acb6fa41",
+    "src/rithmic/tools/general.py_docs.md": "8fb641d816406ff81e825ad2d9d05843d65a7b530de41f8bb32ba7fc70aa1e09",
+    "src/rithmic/tools/doc.md": "f50595f43bc303a6cae4faf8228c573a90a9c0241237d9bf14939d9c91ee9458",
+    "src/rithmic/tools/pyrithmic_exceptions.py_kw.md": "3b12e6c8799a186f922cf6bc2f1c6d824a6d321737577a3acba4b9c4731f50a1",
+    "src/rithmic/tools/meta.py_kw.md": "a504e5885e98fe481555f2430bbe66d3c4309ee936a191edeb1cb085c16104ec",
+    "src/rithmic/interfaces/index.md": "994f9b009711c0a6a4e12b33d8d5c44baec55ee94ed9cd7df37517ab7c974ec8",
+    "src/rithmic/interfaces/base.py_kw.md": "1c6ebcaf911c38ee95a6bf95d25ee6d51d98211f0c749e6f501188e284b5ce91",
+    "src/rithmic/interfaces/base.py_docs.md": "3d58af52b85c56342851ba25aa0d3c64f40f544a2ca14f7b54adda01c8765071",
+    "src/rithmic/interfaces/sub.md": "051d48ae9052516cf70926817f5b3a4aa17c1a2d1315b0814e32fe97bb1ee01a",
+    "src/rithmic/interfaces/__init__.py_kw.md": "169e5147a8d7caf054ab542873a29971239625d7bc4c9ea08c9d717d28a3e413",
+    "src/rithmic/interfaces/__init__.py_docs.md": "40aeecc4b4d42edca17a3c4909e1460e0a64e38052955f64997c7c478389a1f6",
+    "src/rithmic/interfaces/doc.md": "31f09fa9af13b20d992bbf849b1faef90fac509e45be2efd00609613b5494344",
+    "src/rithmic/interfaces/ticker/index.md": "c96b7678526c823d3f73e392beb022a3a7ea416ed32442e97d49c74732eaa6b7",
+    "src/rithmic/interfaces/ticker/sub.md": "ad426230fa862128caf9d3dfd01109172aa08d894358a7b1e758c9bc5d3b1746",
+    "src/rithmic/interfaces/ticker/__init__.py_kw.md": "b574a6d62bbbc22bcf0d833f44153d0e2043e43341f45288488a5e652849f88a",
+    "src/rithmic/interfaces/ticker/__init__.py_docs.md": "a8eca968f0ad433f9e95b13e2ff30af715c7a4371f16119abf7da4a64a45f186",
+    "src/rithmic/interfaces/ticker/doc.md": "601f5a7c194d0fe2caba9fc1eaafd53f6ac614e598326e0591d0fd1230a47b92",
+    "src/rithmic/interfaces/history/history_api.py_docs.md": "d3c61b4ecc6e4207b2e212a25a640ad921cd163882fc9957fb9058c1fa4c706a",
+    "src/rithmic/interfaces/history/index.md": "d55bb80e130c551c40de744b00e3ec40a6a31bb704bfc23a152db10a5d82c142",
+    "src/rithmic/interfaces/history/sub.md": "edbab78a3eb652f763574f0fb512d23c2e37ee0441dbf08828d39869fcbcca87",
+    "src/rithmic/interfaces/history/history_api.py_kw.md": "c69f0eebda9b1111e4e8a0575d2da2dd1e2374267b44ded5bc37fa77f472b169",
+    "src/rithmic/interfaces/history/__init__.py_kw.md": "c8a1f3838c6d9616f2aa6daa348c53ddd9911bd9a688b06d36b3cea5339bdc59",
+    "src/rithmic/interfaces/history/__init__.py_docs.md": "c5e158744ebea8a53362b2ee3e5eba62a1681704324e8f4b873eabd5cf8d8571",
+    "src/rithmic/interfaces/history/doc.md": "9c196c58985f4967369de13cace406ec1234f7f9c9b19756994cd13c6df8d2f4",
+    "src/rithmic/interfaces/order/order_types.py_kw.md": "fd4bec23d62fe46aa7bf1389085e572f1cdfed65368ac7d5175547d9772e5b72",
+    "src/rithmic/interfaces/order/status_manager.py_docs.md": "2328c2e3ba5d393c61d36a3d555a223bbfc2186c2863eeddbdb3fdbea3cdcac4",
+    "src/rithmic/interfaces/order/status_manager.py_kw.md": "e0b1e9d5c9a0ecc4ddd09eab394b50cc5071b745da933624fd00e0740ada4a46",
+    "src/rithmic/interfaces/order/index.md": "ec277b357fe2306e6c8b30feab8b59648fa313b61466d7e4914fd98ed95891d3",
+    "src/rithmic/interfaces/order/order_api.py_kw.md": "f0d14acdfe89c8879ab2c81755179fc0169097ef46bbb2581a27936040ef5f42",
+    "src/rithmic/interfaces/order/sub.md": "cc360e4442a5f38df2d713e9bc53ab526e2704d904361be04155e155a39d0d24",
+    "src/rithmic/interfaces/order/__init__.py_kw.md": "1c63ca53f0ee3a68a73bec123e0539be3ca8380718a9595e7b70e1eef739b275",
+    "src/rithmic/interfaces/order/order_types.py_docs.md": "0ddf3b807c1cc359f3995f8145c09de5caab83106172510b175e5dfeff4d3ba7",
+    "src/rithmic/interfaces/order/__init__.py_docs.md": "de828263427c09d9f56379a4d7830d5b4d028eea883f531348368041e8a7cfd0",
+    "src/rithmic/interfaces/order/order_api.py_docs.md": "aa388cd9ba8795a3c2cf7e68bb5035cb31c0470176596eaf788ea8fb1b9423fc",
+    "src/rithmic/interfaces/order/doc.md": "2afc53f9898284ef33b9821e74d987587be944d309d7ad7066f2871a1a3dce08",
+    "src/rithmic/protocol_buffers/request_bracket_order_pb2.py_kw.md": "5f31f869b64d953d18ad93a059c783b583687fb3cea9aaa8370c13ea351d6c40",
+    "src/rithmic/protocol_buffers/response_new_order_pb2.py_docs.md": "59f2c0bfed185fcac4f929c9f60388ad2c9c7793366272910c59290f1e43184b",
+    "src/rithmic/protocol_buffers/response_tick_bar_replay_pb2.py_docs.md": "8c13155363ac4d7f33660f9d1b15e70be53cade1bfb6fa71fdc66c06eda06542",
+    "src/rithmic/protocol_buffers/response_logout_pb2.py_docs.md": "8cc5351b7015ce517402f4a1e01a216a70723c912a6701fcf84e3b15a06d2472",
+    "src/rithmic/protocol_buffers/request_update_target_bracket_level_pb2.py_docs.md": "896ab719766a7b2c79b57d219074774f1d88a1b624e3150c0522fdaead44a534",
+    "src/rithmic/protocol_buffers/request_time_bar_replay_pb2.py_docs.md": "88754ae40b108c9c575638a8322e1121b9daceb04130f1613ce5eda2d20e0dc6",
+    "src/rithmic/protocol_buffers/request_tick_bar_replay_pb2.py_kw.md": "8fefbf695fdf3b732c602a36b4a7261f7ada7b451c65cb733cc94ff4fc0c4cc3",
+    "src/rithmic/protocol_buffers/rithmic_order_notification_pb2.py_docs.md": "ec4553bf86429bdc3b43e57fa532a26f05104f5d693529457f18ffac73fcab66",
+    "src/rithmic/protocol_buffers/response_logout_pb2.py_kw.md": "cf0daf9d732482c7cd982e5ab214cc9b4bd0ce9977897e48eec92ff9a8735507",
+    "src/rithmic/protocol_buffers/request_subscribe_for_order_updates_pb2.py_kw.md": "950b0d4cb7c6678be726e5215f4594fc8ff9891f072cb2861dd9d94b7b5d8d20",
+    "src/rithmic/protocol_buffers/response_update_stop_bracket_level_pb2.py_kw.md": "2bbb91dd3bbf08124862f1991f99a099a6e5baa3cab392590612434620ba832d",
+    "src/rithmic/protocol_buffers/request_heartbeat_pb2.py_kw.md": "d3ddc637619766d4761da55f1b02933af5ab6520132607c198739bfc337e9ef9",
+    "src/rithmic/protocol_buffers/response_update_target_bracket_level_pb2.py_docs.md": "065604a37487964bb5a8254befe3e5bc0d500ecfb0f69bfea2e691a788279508",
+    "src/rithmic/protocol_buffers/request_front_month_contract_pb2.py_docs.md": "c9e32c178b7c7856fcffe73f7cd7a033204d6250e37ec82c8839f28bbbf8a4b9",
+    "src/rithmic/protocol_buffers/index.md": "25fae7ceac7bcfc89584e20382d8acc17a4f57ddd36ee3500399726aa1862459",
+    "src/rithmic/protocol_buffers/response_front_month_contract_pb2.py_kw.md": "085497f9ab01c499e68326c0ee0b24f1c2f814762ff8176e63068f8531d9692b",
+    "src/rithmic/protocol_buffers/request_login_info_pb2.py_kw.md": "d43f2dabcdd2f1ddfca31dbd8b5b967d93f7ba30031af718ba429d1d371d803f",
+    "src/rithmic/protocol_buffers/response_reference_data_pb2.py_kw.md": "0299393d6f2116cab24470bd944ff38ffa7bfeca47874f1c7c0143201e7b0ffd",
+    "src/rithmic/protocol_buffers/response_login_info_pb2.py_kw.md": "0e60df203c24d3eae95df5f13292bd6c336026b4948049aa9c27432be480580e",
+    "src/rithmic/protocol_buffers/base.proto_kw.md": "4101f80ba03ca104bd4510c4ac75434110bef0682fcfeae1819bdab8a3d34684",
+    "src/rithmic/protocol_buffers/request_login_pb2.py_kw.md": "a90d9ab2a41ec6b6cf8ee4848b77d6e372eec5b65be124cf3f84774c48e5b6d9",
+    "src/rithmic/protocol_buffers/request_heartbeat_pb2.py_docs.md": "5f99b09182c01d3683197a89a90c4196b5ed910e688dc1e239b4c4b1c52f6512",
+    "src/rithmic/protocol_buffers/response_subscribe_for_order_updates_pb2.py_docs.md": "7f9795e7e5d8a27ac105632763fcb17bd794ab27cda5d44f5c1bd1ee7c4b4265",
+    "src/rithmic/protocol_buffers/response_subscribe_for_order_updates_pb2.py_kw.md": "6474bdc23079f589df67b439a70febfa93eb987fa2613e70b82ea34a46a51e9d",
+    "src/rithmic/protocol_buffers/last_trade_pb2.py_kw.md": "317f39724294ea6eb6ebd7fce196c98c21a97a62e1a01e8b1909d6b512b2da36",
+    "src/rithmic/protocol_buffers/response_login_info_pb2.py_docs.md": "126bfe716ebe4b2d6b122b4d623151580721e26c08d58d236b153aebfcd9287a",
+    "src/rithmic/protocol_buffers/response_bracket_order_pb2.py_kw.md": "7658e8f9f606815070ef44a296fe479e6e798cd10d1ecd639a0ab0033ff32d10",
+    "src/rithmic/protocol_buffers/request_market_data_update_pb2.py_kw.md": "0d1c53ff8440537717f71c97e79b245ffe8bba9d79a6166295cbd6aef98ae282",
+    "src/rithmic/protocol_buffers/request_time_bar_replay_pb2.py_kw.md": "9c509b176c61e334fc8daa2de6dd6c69ebb54b63443011e58f55f5673e51f811",
+    "src/rithmic/protocol_buffers/response_market_data_update_pb2.py_kw.md": "53cd17f15171c44ae9a838bc5ea7b7a7cec518e92234b09f8e5dacabf8791601",
+    "src/rithmic/protocol_buffers/response_tick_bar_replay_pb2.py_kw.md": "a3f27fd6e8289015939badf8d5ac7c820b3f4eff79e329e909e88a109adf84dd",
+    "src/rithmic/protocol_buffers/response_heartbeat_pb2.py_docs.md": "4bfd81110998437b53757b8e5963ac2816dd2bdfac0b7e2a9a66ae0d63762742",
+    "src/rithmic/protocol_buffers/request_cancel_order_pb2.py_kw.md": "27259b590e2530aeb3c8cd8f60a7ed026ac24ddf77914fb1391a1b33b7e5335a",
+    "src/rithmic/protocol_buffers/response_time_bar_replay_pb2.py_docs.md": "9dc84df6d1d65cb4c7f638dc439bda657bfaa517e5de98a165e789f0060e916d",
+    "src/rithmic/protocol_buffers/request_account_list_pb2.py_kw.md": "8310507335a07f8614df47c019f6b47f2aaf25fd5ab397e2ee308cc698e56bf8",
+    "src/rithmic/protocol_buffers/request_modify_order_pb2.py_kw.md": "ac0d548ac46489cc2377fcad54fe57143ec564de4a6df940c329a7630cb6d21c",
+    "src/rithmic/protocol_buffers/response_login_pb2.py_kw.md": "2714da0c2ae05423f1b2656d0395c6bf0c25fbacbd24c60e84f8a440292d77cf",
+    "src/rithmic/protocol_buffers/best_bid_offer_pb2.py_kw.md": "6bd519392b2cbed35c8f1f4758048e077dea96a51803fa9d8926a8c83962e5a8",
+    "src/rithmic/protocol_buffers/exchange_order_notification_pb2.py_kw.md": "49d03da557a1a2ea6e350ca48a89eddeb843e6ddf4c4c704c789c76a94e9dd4e",
+    "src/rithmic/protocol_buffers/response_cancel_order_pb2.py_docs.md": "478fa1bd9c66faacc181aa3d27c2f9747dc38d58efde179a3329b15a42ab712e",
+    "src/rithmic/protocol_buffers/request_bracket_order_pb2.py_docs.md": "8d6ecab9997d1a7dc044097e8b179c12df2f2f41e7c13fe450ac6c1d2902ab09",
+    "src/rithmic/protocol_buffers/request_rithmic_system_info_pb2.py_docs.md": "16fe41b20ee82b590668bd88bbeb0cb46c2071cc96a06d2d381da50b43ad0801",
+    "src/rithmic/protocol_buffers/request_trade_routes_pb2.py_kw.md": "f835fff8949581c3223bb6c6b3586234362c2b69903c6a4295951dba29b4110c",
+    "src/rithmic/protocol_buffers/last_trade_pb2.py_docs.md": "67f163c341dc5124e53bd1ea3f467b0974114764001fe6e8c0f6a217bfde1d14",
+    "src/rithmic/protocol_buffers/request_update_target_bracket_level_pb2.py_kw.md": "e2845e7f821e9858fbb1679885d5f6a36473c47ef61830c6feeab0dd6b596187",
+    "src/rithmic/protocol_buffers/base_pb2.py_docs.md": "4a957696539e178c429f545b980c9c22fea32b51778719fd1b3da2b5c704a1a9",
+    "src/rithmic/protocol_buffers/request_subscribe_for_order_updates_pb2.py_docs.md": "beaebb5022449f00de48c9da7639b846f06003b6a76a07b544ec517ebd8d7d45",
+    "src/rithmic/protocol_buffers/request_cancel_order_pb2.py_docs.md": "88ad4fea7f9919283658f66085fcf4a1c31eb3f89fa35189b770c92ad29677ba",
+    "src/rithmic/protocol_buffers/request_show_order_history_detail_pb2.py_docs.md": "d50d349b3d32dd1324315b4bff8000ab309c3dfe7e51f8adfc67e60c477de8a4",
+    "src/rithmic/protocol_buffers/response_login_pb2.py_docs.md": "691f2b7f3f431ee4792e4abdb5575896996a8ece07c3d76247ceb6c02c2d40db",
+    "src/rithmic/protocol_buffers/request_subscribe_to_bracket_updates_pb2.py_kw.md": "1a38593c5a119f71e9d2587bcb6f886bc4eaf1c9e60ee3c6a824b625684d34e6",
+    "src/rithmic/protocol_buffers/request_show_order_history_detail_pb2.py_kw.md": "2531f409398a143f9c397e8ed21bd2cfd5644cee01cd0d9d15ccb28f2d67bcd4",
+    "src/rithmic/protocol_buffers/request_login_pb2.py_docs.md": "489414c805ad4a79d09fa243d896973a68566b6b642e152aaec1dc24ae0e503e",
+    "src/rithmic/protocol_buffers/response_account_list_pb2.py_docs.md": "8d0dac1ce3c250b9ab3166ea675d2d1b68da2390faabb2d94921004718fc6fc5",
+    "src/rithmic/protocol_buffers/request_new_order_pb2.py_kw.md": "a822d77a3f1b326c91815a10a96099c40e147c25b2835247324c4af64dc87ea0",
+    "src/rithmic/protocol_buffers/sub.md": "987e768ae045ab64d02d139d21e3817c60d2a9c692974d8cd58368ccf71d84f7",
+    "src/rithmic/protocol_buffers/response_front_month_contract_pb2.py_docs.md": "d3d33ffaebcc2a5e87eda95aa86b081b27642428590f07dc8bb933ccf24cc052",
+    "src/rithmic/protocol_buffers/request_update_stop_bracket_level_pb2.py_kw.md": "ae453c59c5d5bc6ba3c8d9d03ee7e815da885496c2120859ff4682be81906254",
+    "src/rithmic/protocol_buffers/request_front_month_contract_pb2.py_kw.md": "70ce22a638b3bac599751b026f1babca0ee0a74a02058d4275b4ba0d01d7f769",
+    "src/rithmic/protocol_buffers/__init__.py_kw.md": "b5f23fa0282a92b9fa5a34a2029538a261ebb0c65759f1a04f5624c3c86ab075",
+    "src/rithmic/protocol_buffers/response_heartbeat_pb2.py_kw.md": "32fc61e3e5d3849dd315a7d6cec5c25a66d08daa319e9bf8e994fc1db8058051",
+    "src/rithmic/protocol_buffers/request_reference_data_pb2.py_kw.md": "37af913e055339e6ee86beeb5754b7976577b0ef4713989956985eda5e1d0aac",
+    "src/rithmic/protocol_buffers/__init__.py_docs.md": "13e3cf96ab73eca3e7a44e0b7611609de7590289021827b29ec719d523ee3a39",
+    "src/rithmic/protocol_buffers/response_trade_routes_pb2.py_kw.md": "ae3484bab0667d8824c2510a6f68e07dabdcaf83a67895af845b11b4bcffe9a1",
+    "src/rithmic/protocol_buffers/response_rithmic_system_info_pb2.py_kw.md": "c1ff250ff994b2f18a88c0a5b19b87263fda2055dee7da87e1e01df8cba8856b",
+    "src/rithmic/protocol_buffers/response_show_order_history_detail_pb2.py_kw.md": "f8c2b63f05c0526c7b4ab635d5a7a835b4a19e5d4a471b89a32b0a9f4ddb632c",
+    "src/rithmic/protocol_buffers/rithmic_order_notification_pb2.py_kw.md": "d710021780c7364718332a0efc1ba08576c8a585786169bb986c80cb97a795ad",
+    "src/rithmic/protocol_buffers/response_reference_data_pb2.py_docs.md": "fefe7ed1abe1ab1a2316dd7bfa5ee0dd50b78eb0705120f345acf4b074c078ba",
+    "src/rithmic/protocol_buffers/request_tick_bar_replay_pb2.py_docs.md": "464df1bde57f5b04fda647c0a57afd8b4825509e78c2caa6eed14fc452a2bc89",
+    "src/rithmic/protocol_buffers/doc.md": "5035365f612ef8a4465fba0f440e11996379b5f9f0ebfd4d6eac40c69a5800f2",
+    "src/rithmic/protocol_buffers/response_market_data_update_pb2.py_docs.md": "990e3368b9eba117ba7663dd41148b54ba9773e9cf3f299d707e0f94dc23436f",
+    "src/rithmic/protocol_buffers/response_rithmic_system_info_pb2.py_docs.md": "e7d898e7ca64060b15a20407a262770fddbe01243d0106a9eb4aa0530ab0f21e",
+    "src/rithmic/protocol_buffers/request_modify_order_pb2.py_docs.md": "7b3b89ee47c1316766442bf5deec60ab088dc36b0873122a7e30fcfd2dbb3a74",
+    "src/rithmic/protocol_buffers/request_login_info_pb2.py_docs.md": "7c5b431b974bb24cc55c2ed8cafeff0b1a497bc47d5d030d3a938d428dd71fb0",
+    "src/rithmic/protocol_buffers/response_bracket_order_pb2.py_docs.md": "8e7767c820409256d4e768d5405bf314a3d18df258b889d2a5e3f59ef5e6b737",
+    "src/rithmic/protocol_buffers/request_trade_routes_pb2.py_docs.md": "c85e0dcf6743ecca4db1f8f916c1ff56b8bba3d3a8ba0ce19647102870dcfda3",
+    "src/rithmic/protocol_buffers/request_update_stop_bracket_level_pb2.py_docs.md": "8922e79bec3df846f9ef952da4dd0bbd66e2fda298f54ba2961305fddd9694f0",
+    "src/rithmic/protocol_buffers/exchange_order_notification_pb2.py_docs.md": "369ea988138a9940600619b19842a74c06fe99353aa1dc78115b7c350240c197",
+    "src/rithmic/protocol_buffers/request_logout_pb2.py_docs.md": "cf5241225af97bc0910f188a5dad524e0cd260f72e3afdc9b1602e2b38b6f00b",
+    "src/rithmic/protocol_buffers/request_rithmic_system_info_pb2.py_kw.md": "f5c1d7df4ae3225aad05b39a1806614e7f68ad8ef4de1578b80357ce707bdae2",
+    "src/rithmic/protocol_buffers/base.proto_docs.md": "40f2f92dbc58a20756dd7d06cb8705fa8d835198d6f90a8bf17ec2f07feb45ed",
+    "src/rithmic/protocol_buffers/request_market_data_update_pb2.py_docs.md": "c0c6bf92dedb88bdfed293361c00ff0ba70dccc6ccd0425c02ac82533583b936",
+    "src/rithmic/protocol_buffers/request_logout_pb2.py_kw.md": "67161850d8f73b8e80c843db10f1a6171602c75999a95dedd8f109f12508e6cd",
+    "src/rithmic/protocol_buffers/response_update_target_bracket_level_pb2.py_kw.md": "2dea19db94d3ce090171b64bb2ea28e167d8711c114b2cba950b56852ffb75cc",
+    "src/rithmic/protocol_buffers/request_account_list_pb2.py_docs.md": "3a50589b12c889365db6e6a3518708c5d584fafda94b5dd12b53dee901c5a733",
+    "src/rithmic/protocol_buffers/response_cancel_order_pb2.py_kw.md": "d29b8631b7551f77242af1bee5fee39c9602131e420a80e8f8dff902f1cec1f8",
+    "src/rithmic/protocol_buffers/response_update_stop_bracket_level_pb2.py_docs.md": "5e3400876d736f3bf2004c18307f75aac8b649fbfc2a27eb2846b1b9272982fc",
+    "src/rithmic/protocol_buffers/response_trade_routes_pb2.py_docs.md": "8d57b591ec45811871242d60370dd952b09522346a3eb18b768e993977a8b8e9",
+    "src/rithmic/protocol_buffers/best_bid_offer_pb2.py_docs.md": "9927b3abd510890bfbac5775a165a03148209d0d6b0ad17f8a02efb3ca2555be",
+    "src/rithmic/protocol_buffers/response_show_order_history_detail_pb2.py_docs.md": "14eb464015122379671e2868cd64d3da5219ce158b924873587650af46b9b545",
+    "src/rithmic/protocol_buffers/response_new_order_pb2.py_kw.md": "fd9fe610d4872ae1bb9e395eefc1cdfa2a3e6c096fcfa579b5d8bf08cede55a5",
+    "src/rithmic/protocol_buffers/base_pb2.py_kw.md": "db2ce38246e5abc2db90b6d87125dab959d3511e5d9c2445941fd25e3c48e66b",
+    "src/rithmic/protocol_buffers/request_new_order_pb2.py_docs.md": "5d6d3dc98d1dd51cfbdfb55de642f3c88594c9e2d782ad5f74f58ee11d18d0f2",
+    "src/rithmic/protocol_buffers/response_account_list_pb2.py_kw.md": "4d3eda90f31117b4f330e1303c94479f57bcdb93d7db3ab3103feea250053d43",
+    "src/rithmic/protocol_buffers/request_subscribe_to_bracket_updates_pb2.py_docs.md": "197d587f609cd67dd03ce39f2f02cf5c3ccb569611278e24666a19749288503f",
+    "src/rithmic/protocol_buffers/response_time_bar_replay_pb2.py_kw.md": "f7ae04bbc4b6fae1f8618547d27bca7a211bf81fa31c29e5fe6386dda2bd97d2",
+    "src/rithmic/protocol_buffers/request_reference_data_pb2.py_docs.md": "cc49d98c04485ab016b822a31f56b019a548b23da88747735356915741ea6f9f",
+    "src/rithmic/config/index.md": "99b9ad6f0c50eb44a31a8974f15bb1df066ab2e3507025850c4ca8b66d815576",
+    "src/rithmic/config/credentials.py_docs.md": "75e58df1e95778808cb2c6db4388f7191eeca1595b57f54997c6d88d0bb2b7cc",
+    "src/rithmic/config/credentials.py_kw.md": "8ca667f1b8ea47e3f750a8f52909bd3198832c44abe45a930ce655f91f31606d",
+    "src/rithmic/config/sub.md": "4349601013f56fdcba5f661c52c318ce6dddf3806034e4777e333cc7bb80151d",
+    "src/rithmic/config/__init__.py_kw.md": "c2f793b900c6147a97c85c38175be944c2089d9b26784c1c1c55acf751d9b0cd",
+    "src/rithmic/config/__init__.py_docs.md": "e88f7cc7a8abe3f8fa9d8822635d50c87c5bd5df8d1d82685c3f931dd3118761",
+    "src/rithmic/config/doc.md": "c6fa66c185c9cfca4825a9787f18a601b456c99291287c0bcfd8b87e1b7f6a6a",
+    "src/rithmic/config/envs/index.md": "b1a44e5013cebb9a835e12bc608933d2a9aad9ae21f34e2f5b9ba5a4e3814deb",
+    "src/rithmic/config/envs/RITHMIC_CREDENTIALS_SKELETON.ini_kw.md": "ff882c6e51cd3a891eca647a05403349cc8d09e60ae723a567c902972c3cd3ed",
+    "src/rithmic/config/envs/sub.md": "ca99398e220669d709ab760ad915c400579a85f33cac54e4b8256fc77bedab9d",
+    "src/rithmic/config/envs/__init__.py_kw.md": "d256db5b5a69bac19c178d61cbb8a92042d18dd301cba916b3af7e1121feef42",
+    "src/rithmic/config/envs/__init__.py_docs.md": "b05def82ca41593de9472e6f8c93301f6945756c75ff6b6377b91132ef87367a",
+    "src/rithmic/config/envs/doc.md": "529ee102e1fd3fae2c47f7422b04586db995ec1154c7fee0146bd1caee756e71",
+    "src/rithmic/config/envs/RITHMIC_CREDENTIALS_SKELETON.ini_docs.md": "074944f61f19c375ce7b5c2680205dacdccae33fd3521a050ae6a26c95b18b02",
+    "src/rithmic/certificates/rithmic_ssl_cert_auth_params_kw.md": "4cf105133431f11d8e394a3c9da35b8ad1a5b85e8d514820edb59acdf7cb8799",
+    "src/rithmic/certificates/index.md": "fa90694f95b525614165a66953317f5d7468d45a618658dd7cb2e992394acc3e",
+    "src/rithmic/certificates/rithmic_ssl_cert_auth_params_docs.md": "3b7d05a34f2ce2de3089c5eed56b9ef3e4a75ade19a78973b252995b0d207d06",
+    "src/rithmic/certificates/sub.md": "751761c45452f1ffca5c339452806a7b3c48b29d1cc727b281d8ce3a1eb087f2",
+    "src/rithmic/certificates/__init__.py_kw.md": "e85da53bc2336255dc76a84100aef6e898b09c89bdba896ab82b30698c0e0fb4",
+    "src/rithmic/certificates/__init__.py_docs.md": "125ab95e0b08e69f88a43de0e8d2fb592de6291af1930b2184d993bd3099f970",
+    "src/rithmic/certificates/doc.md": "dc88e6b5d44e5d1f4395c85b104dc67a626c4e839ba5eb50c42ea5f1753708a7",
+    "src/rithmic/callbacks/index.md": "096183a6665545b92b03a351c9497d6dea9f5bf208c57fc9e717234da0b8279f",
+    "src/rithmic/callbacks/callbacks.py_docs.md": "01393b3fbffa40039ec6f0e62ff57ff5d14ce97aa1fafb045a48d4022ccf405b",
+    "src/rithmic/callbacks/sub.md": "29c0f81626348f2d01de746d52d7d4b75d77de500ebef48749e60f8d1bb2a312",
+    "src/rithmic/callbacks/__init__.py_kw.md": "eade6c9af43f7b58a7749791649578fe862f8949f2c0d4e1f6cf21595c66626d",
+    "src/rithmic/callbacks/__init__.py_docs.md": "8f33d8d3b62119b8452e3f52948b2a2cccc99a4ef454368964bfc411e3c2e2e7",
+    "src/rithmic/callbacks/doc.md": "a9efe8af1ab4b2a3431a5dc27c08521f694095ae0fdd9706b734778072563f0f",
+    "src/rithmic/callbacks/callbacks.py_kw.md": "646ee9f2206416268519b5942c3c45bd7ab6c3b9902872d39bba5361429bf7b9",
+    ".vscode/settings.json_kw.md": "2e40ef76886b6586495a17c8a8f4c3729d53c17b3d87177df0fe8a05982df854",
+    ".vscode/index.md": "603cd82d1e258c21f6efbfb1003e4e25a947c55dfa63fd6e44d3b80c5a5ca95f",
+    ".vscode/sub.md": "20f8b73c0c7a164ec0ee9fd42c19b1d76b0a7ad0617ae028d9b2d1826f96d568",
+    ".vscode/doc.md": "abbd18d3e8163c564490b3e11ed3c6e83faffe6bdc0671b28ff42004b3ecd121",
+    ".vscode/settings.json_docs.md": "06bc07566604f2767e656650163ee4098e070ed291c32ef07ef6d83512a738ac",
+    ".github/index.md": "811d9e321e7afb9fd0ddf7dc77ac8dc259f588e16b878d98ea8014299300fce7",
+    ".github/sub.md": "09e1a4bff496036e55e498c8b0450e576a64b800d05200e3d0e234eb4a63ec1f",
+    ".github/doc.md": "83124b852e637e72c0daad2a3c55077c4405dfe10d25b55f6ee95fce0b7f9d1a",
+    ".github/workflows/index.md": "d0e1e7190009caa1709c1657dcba68ea00663d4a14f386c96c8abe54db2986b0",
+    ".github/workflows/test.yml_docs.md": "201e2d85bf06f1b8500ca7e7a789ed09253786265a5aed96fdca925bcb0d96e8",
+    ".github/workflows/test.yml_kw.md": "22a32104ca8d78c1ceb3496bb2d60cf24205be23b344d0b99b7bcc8c3ebe92ed",
+    ".github/workflows/sub.md": "0fd5a16e877ea45b15faeb8d11af04cfb802c4571dbe462fecf5f91bee7d3eaf",
+    ".github/workflows/doc.md": "710a7472d67172a6d7a76a09659045339fc32241a11341c97faeeab992ffd392",
+    ".github/workflows/release.yml_docs.md": "f43d525be4411977ca205854323694fdc48b2d48941eba80a48148a61b86bf6a",
+    ".github/workflows/release.yml_kw.md": "1306ce0a6f59cf1766cb3b045a2ee98e12aa232429a9483d4300391847924ce8"
+  },
+  "errors": [
+    "Error processing src/rithmic/interfaces/ticker/ticker_api.py: list index out of range"
+  ],
+  "end_time": "2025-11-15T11:02:23.704198"
+}
